@@ -1,6 +1,6 @@
 Welcome !
 if you are from iran or you understand persian :
                           you can visit my persian blog for learning python and C# ,...:
-                                           URL : [منزلگه ققنوس](http://iran-programming.blogfa.com)
+                                           URL : http://iran-programming.blogfa.com
 
 
